@@ -1,5 +1,22 @@
 # GaiaGIS
 
+<p align="center"><img src="docs/media/banner.svg" alt="GaiaGIS — Cartography of a virtual world" width="100%"></p>
+
+<p align="center"><strong>A local-first geographic information system for exploring the original Final Fantasy VII world.</strong></p>
+
+<p align="center">
+  <a href="https://github.com/Zaxaerith/ff7-GaiaGIS/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/Zaxaerith/ff7-GaiaGIS?style=flat-square"></a>
+  <a href="https://github.com/Zaxaerith/ff7-GaiaGIS/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/Zaxaerith/ff7-GaiaGIS/actions/workflows/ci.yml/badge.svg?branch=main"></a>
+  <a href="LICENSE"><img alt="Code license: GPL-3.0-only" src="https://img.shields.io/badge/code%20license-GPL--3.0--only-506779?style=flat-square"></a>
+  <img alt="Windows x64" src="https://img.shields.io/badge/Windows-x64-0078D4?style=flat-square">
+  <img alt="Web viewer" src="https://img.shields.io/badge/platform-Web-287ca3?style=flat-square">
+  <img alt="QGIS interoperability" src="https://img.shields.io/badge/interoperability-QGIS-589632?style=flat-square&amp;logo=qgis">
+</p>
+<p align="center"><a href="https://zaxaerith.github.io/ff7-GaiaGIS/"><strong>Open Web Viewer</strong></a> · <a href="https://github.com/Zaxaerith/ff7-GaiaGIS/releases/latest">Windows download</a> · <a href="docs/user/getting-started.md">Getting started</a> · <a href="https://github.com/Zaxaerith/ff7-GaiaGIS/issues">Report an issue</a></p>
+<p align="center">Globe &amp; 13 projections · World and Field GIS · Spatial evidence · Local workspaces · GeoPackage exchange</p>
+
+---
+
 A local-first GIS reconstruction of the original FINAL FANTASY VII world, with a Globe, thirteen projections and separate native WM2/WM3 maps. V1 Geometric Gaia is a mathematical reconstruction, not official FF7 geography. Its Earth-sized reference sphere is an explicit assumption.
 
 ## Quick start
